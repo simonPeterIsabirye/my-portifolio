@@ -1,0 +1,62 @@
+export const PORTFOLIO_DATA = {
+  name: "Simon Peter Isabirye",
+  role: "Full-Stack Developer & AI Engineer",
+  bio: "Crafting advanced digital experiences through code and intelligence. Specializing in high-performance web applications, AI integration, and robust software architecture.",
+  github: "https://github.com",
+  linkedin: "https://linkedin.com",
+  services: [
+    {
+      title: "Web Coding",
+      description: "Building immersive, high-performance web applications with modern frameworks and cutting-edge design principles.",
+      icon: "Code2",
+    },
+    {
+      title: "AI Engineering",
+      description: "Integrating advanced LLMs and machine learning models to create intelligent, autonomous systems and features.",
+      icon: "BrainCircuit",
+    },
+    {
+      title: "Software Development",
+      description: "Architecting scalable, maintainable software solutions across various platforms and technologies.",
+      icon: "Cpu",
+    },
+  ],
+  projects: [
+    {
+      title: "Neural Nexus",
+      category: "AI Engineering",
+      image: "https://picsum.photos/seed/neural/1200/800",
+      description: "A decentralized AI processing network built for high-scale inference and autonomous agent orchestration.",
+      tags: ["React", "Python", "TensorFlow"],
+      github: "https://github.com",
+      link: "https://example.com",
+    },
+    {
+      title: "Quantum UI",
+      category: "Web Coding",
+      image: "https://picsum.photos/seed/ui/800/800",
+      description: "A design system focused on micro-interactions and fluid animations for next-gen interfaces.",
+      tags: ["TypeScript", "Framer Motion", "Tailwind"],
+      github: "https://github.com",
+      link: "https://example.com",
+    },
+    {
+      title: "Core Arch",
+      category: "Software Development",
+      image: "https://picsum.photos/seed/arch/800/800",
+      description: "Enterprise-grade backend architecture for real-time data processing and high-availability systems.",
+      tags: ["Node.js", "Go", "Kubernetes"],
+      github: "https://github.com",
+      link: "https://example.com",
+    },
+    {
+      title: "Visionary AI",
+      category: "AI Engineering",
+      image: "https://picsum.photos/seed/vision/1200/600",
+      description: "Computer vision platform for real-time object detection and spatial analysis in industrial environments.",
+      tags: ["PyTorch", "OpenCV", "C++"],
+      github: "https://github.com",
+      link: "https://example.com",
+    },
+  ],
+};
